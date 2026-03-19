@@ -3,6 +3,10 @@
  * SOS Emergency System - Add Casualty Form
  */
 
+// Enable error reporting for development/debugging
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
 require_once "db.php";
 
 // Get incident ID from URL parameter

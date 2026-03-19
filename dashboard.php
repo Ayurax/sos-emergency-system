@@ -4,6 +4,10 @@
  * Display and manage incidents
  */
 
+// Enable error reporting for development/debugging
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
 require_once "db.php";
 
 // Get incidents from database

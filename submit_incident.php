@@ -5,6 +5,10 @@
  * Merges functionality from: api_log_call.php + api_incident_action.php
  */
 
+// Enable error reporting for development/debugging
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
 header('Content-Type: application/json');
 require_once "db.php";
 

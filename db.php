@@ -4,6 +4,10 @@
  * Single source of truth for database configuration
  */
 
+// Enable error reporting for development/debugging
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
 $servername = "127.0.0.1";
 $username = "root";
 $password = "";

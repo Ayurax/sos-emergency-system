@@ -4,6 +4,10 @@
  * Merged from Backend/api_assign_team.php, now uses root db.php
  */
 
+// Enable error reporting for development/debugging
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
 require_once "db.php";
 
 $response = ['status' => 'error', 'message' => 'Invalid request'];

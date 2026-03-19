@@ -1,0 +1,18 @@
+# Deprecated/Old Files
+Backend.deprecated/
+Fronted_.deprecated/
+
+# Development
+.DS_Store
+Thumbs.db
+*.log
+.vscode/settings.json
+
+# Database backups
+*.sql.bak
+*.dump
+
+# Temporary files
+*.tmp
+*.temp
+~*
