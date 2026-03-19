@@ -1,0 +1,588 @@
+/* ===================================
+   SOS Emergency System - Unified Stylesheet
+   Consolidated CSS for all pages
+   =================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* ===== HEADER & NAVIGATION ===== */
+
+header {
+    background: #1a6b3c;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* ===== CONTAINERS & LAYOUT ===== */
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.full-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a6b3c 0%, #2d9e5f 100%);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    margin: 0 0 10px 0;
+    color: #1a6b3c;
+    font-size: 24px;
+}
+
+.card p {
+    margin: 0;
+    color: #666;
+}
+
+/* ===== FORMS ===== */
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #333;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="phone"],
+input[type="search"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus,
+input[type="phone"]:focus,
+input[type="search"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1a6b3c;
+    box-shadow: 0 0 5px rgba(26, 107, 60, 0.2);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* ===== BUTTONS ===== */
+
+button,
+.btn {
+    width: 100%;
+    padding: 12px 20px;
+    background: #1a6b3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+    margin-bottom: 10px;
+}
+
+button:hover,
+.btn:hover {
+    background: #145530;
+    transform: scale(1.02);
+}
+
+button:active,
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* Special SOS Button */
+.sos-btn {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #d32f2f, #ff6f00);
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 40px auto;
+    box-shadow: 0 8px 20px rgba(211, 47, 47, 0.4);
+    transition: all 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sos-btn:hover {
+    background: linear-gradient(135deg, #b71c1c, #e65100);
+    box-shadow: 0 12px 30px rgba(211, 47, 47, 0.6);
+    transform: scale(1.05);
+}
+
+.sos-btn:active {
+    transform: scale(0.95);
+}
+
+.sos-text {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Secondary Buttons */
+.btn-secondary {
+    background: #666;
+}
+
+.btn-secondary:hover {
+    background: #555;
+}
+
+.btn-danger {
+    background: #d32f2f;
+}
+
+.btn-danger:hover {
+    background: #b71c1c;
+}
+
+.btn-success {
+    background: #388e3c;
+}
+
+.btn-success:hover {
+    background: #2e7d32;
+}
+
+/* Incident Type Buttons */
+.incident-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.incident-btn {
+    width: 100%;
+    padding: 20px;
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.incident-btn:hover {
+    border-color: #1a6b3c;
+    background: #f0f8f5;
+    transform: translateY(-3px);
+}
+
+.incident-btn.active {
+    border-color: #1a6b3c;
+    background: #1a6b3c;
+    color: white;
+}
+
+.incident-emoji {
+    font-size: 32px;
+}
+
+/* ===== TABLES ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table thead {
+    background: #f5f5f5;
+    border-bottom: 2px solid #ddd;
+}
+
+table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+}
+
+table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+table tbody tr {
+    transition: background 0.2s;
+}
+
+/* ===== BADGES & INDICATORS ===== */
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Severity Colors (1-5) */
+.severity {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    min-width: 80px;
+}
+
+.severity-1 {
+    background: #c8e6c9;
+    color: #2e7d32;
+}
+
+.severity-2 {
+    background: #fff9c4;
+    color: #f57f17;
+}
+
+.severity-3 {
+    background: #ffe0b2;
+    color: #e65100;
+}
+
+.severity-4 {
+    background: #ffccbc;
+    color: #d84315;
+}
+
+.severity-5 {
+    background: #ffcdd2;
+    color: #c62828;
+}
+
+/* Status Badges */
+.status {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.status-active {
+    background: #ffc107;
+    color: #333;
+}
+
+.status-controlled {
+    background: #4caf50;
+    color: white;
+}
+
+.status-closed {
+    background: #9e9e9e;
+    color: white;
+}
+
+/* Triage Colors */
+.triage {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.triage-Red {
+    background: #ffcdd2;
+    color: #c62828;
+}
+
+.triage-Yellow {
+    background: #fff9c4;
+    color: #f57f17;
+}
+
+.triage-Green {
+    background: #c8e6c9;
+    color: #2e7d32;
+}
+
+.triage-Black {
+    background: #e0e0e0;
+    color: #333;
+}
+
+/* Team Status */
+.team-status {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.team-available {
+    background: #c8e6c9;
+    color: #2e7d32;
+}
+
+.team-deployed {
+    background: #ffccbc;
+    color: #d84315;
+}
+
+.team-off-duty {
+    background: #e0e0e0;
+    color: #666;
+}
+
+/* ===== ALERTS & MESSAGES ===== */
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border-left: 4px solid;
+}
+
+.alert-success {
+    background: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.alert-error,
+.alert-danger {
+    background: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.alert-info {
+    background: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+}
+
+.alert-warning {
+    background: #fff3cd;
+    border-color: #ffeeba;
+    color: #856404;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #777;
+    border-top: 1px solid #eee;
+}
+
+/* ===== UTILITIES ===== */
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+.mb-20 {
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    nav a {
+        display: block;
+        padding: 8px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .incident-buttons {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .sos-btn {
+        width: 150px;
+        height: 150px;
+        font-size: 28px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    table th,
+    table td {
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 18px;
+    }
+
+    .incident-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .sos-btn {
+        width: 120px;
+        height: 120px;
+        font-size: 24px;
+    }
+
+    button,
+    .btn {
+        padding: 10px 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    table th,
+    table td {
+        padding: 6px;
+    }
+}
